@@ -2362,13 +2362,14 @@ gap: 20px;
     padding: 0 var(--mrg-lft);
 }
 .adoptar-main{
-    grid-template-columns: 1f minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto;
-     grid-template-areas:
+    grid-template-areas:
         "titulo"
         "filtros"
         "grilla";
-        justify-items: stretch;
+    justify-items: stretch;
+}
 
 }
 .titulo-adopcion{
