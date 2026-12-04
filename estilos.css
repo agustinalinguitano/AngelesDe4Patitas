@@ -2395,9 +2395,11 @@ gap: 20px;
     grid-column: 1 / -1;
     justify-content: center;
     margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 .grilla-adopcion{
-    grid-template-columns: 1fr;
+   grid-template-columns: minmax(0, 1fr);
 }
 .adopcion{
     flex-direction: column;
@@ -2449,6 +2451,9 @@ gap: 20px;
     height: auto;
     padding: 40px 20px;
     box-sizing: border-box;
+}
+    .boton3{
+    padding: 10px 16px;
 }
  
 }
